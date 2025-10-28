@@ -32,7 +32,7 @@ pip install -r requirements.txt
 
 
 # step 3 : run the app.py file
-python app.py
+python main_sync.py
 
 ```
 
